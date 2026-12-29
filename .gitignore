@@ -14,3 +14,7 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Markdown docs (keep only root README.md on GitHub)
+*.md
+!/README.md
