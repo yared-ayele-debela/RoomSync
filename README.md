@@ -28,42 +28,47 @@
 
 ## App Screenshots
 
-<table>
+<table align="center">
   <tr>
     <td align="center">
-      <img src="docs/screenshots/login.jpg" alt="RoomSync Sign In screen" width="140" /><br />
+      <img src="docs/screenshots/login.jpg" alt="RoomSync Sign In screen" width="185" /><br />
       <strong>Sign In</strong>
     </td>
     <td align="center">
-      <img src="docs/screenshots/households.jpg" alt="Households list screen" width="140" /><br />
+      <img src="docs/screenshots/households.jpg" alt="Households list screen" width="185" /><br />
       <strong>Households</strong>
     </td>
     <td align="center">
-      <img src="docs/screenshots/household-overview.jpg" alt="Household overview screen" width="140" /><br />
+      <img src="docs/screenshots/household-overview.jpg" alt="Household overview screen" width="185" /><br />
       <strong>Overview</strong>
     </td>
     <td align="center">
-      <img src="docs/screenshots/expenses.jpg" alt="Shared expenses screen" width="140" /><br />
+      <img src="docs/screenshots/expenses.jpg" alt="Shared expenses screen" width="185" /><br />
       <strong>Expenses</strong>
     </td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
     <td align="center">
-      <img src="docs/screenshots/balances-settlements.jpg" alt="Balances and settlements screen" width="140" /><br />
+      <img src="docs/screenshots/balances-settlements.jpg" alt="Balances and settlements screen" width="160" /><br />
       <strong>Balances</strong>
     </td>
     <td align="center">
-      <img src="docs/screenshots/record-settlement.jpg" alt="Record manual settlement dialog" width="140" /><br />
+      <img src="docs/screenshots/record-settlement.jpg" alt="Record manual settlement dialog" width="160" /><br />
       <strong>Settlement</strong>
     </td>
     <td align="center">
-      <img src="docs/screenshots/chores.jpg" alt="Chores screen" width="140" /><br />
+      <img src="docs/screenshots/chores.jpg" alt="Chores screen" width="160" /><br />
       <strong>Chores</strong>
     </td>
     <td align="center">
-      <img src="docs/screenshots/bills.jpg" alt="Bills and reminders screen" width="140" /><br />
+      <img src="docs/screenshots/bills.jpg" alt="Bills and reminders screen" width="160" /><br />
       <strong>Bills</strong>
     </td>
     <td align="center">
-      <img src="docs/screenshots/settings.jpg" alt="Settings screen" width="140" /><br />
+      <img src="docs/screenshots/settings.jpg" alt="Settings screen" width="160" /><br />
       <strong>Settings</strong>
     </td>
   </tr>
