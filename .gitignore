@@ -1,0 +1,16 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+# Local environment files (never commit real secrets)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
